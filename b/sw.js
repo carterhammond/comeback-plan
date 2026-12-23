@@ -1,4 +1,4 @@
-const CACHE='board-va7e5e5d1';
+const CACHE='board-v2b304ec5';
 const ASSETS=['manifest.json','icon-192.png','icon-512.png','icon-180.png'];
 
 self.addEventListener('install', e => {
